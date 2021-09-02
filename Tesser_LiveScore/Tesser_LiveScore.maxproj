@@ -2,7 +2,7 @@
 	"name" : "Tesser_LiveScore",
 	"version" : 1,
 	"creationdate" : 3713457289,
-	"modificationdate" : 3713457739,
+	"modificationdate" : 3713457996,
 	"viewrect" : [ 0.0, 103.0, 300.0, 500.0 ],
 	"autoorganize" : 1,
 	"hideprojectwindow" : 0,
@@ -124,6 +124,11 @@
 ,
 			"MaxScoreKeyMap.txt" : 			{
 				"kind" : "textfile"
+			}
+,
+			"IPaddresses.txt" : 			{
+				"kind" : "textfile",
+				"local" : 1
 			}
 
 		}
