@@ -40,14 +40,39 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
-					"id" : "obj-96",
-					"maxclass" : "newobj",
-					"numinlets" : 1,
+					"id" : "obj-109",
+					"linecount" : 4,
+					"maxclass" : "message",
+					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1033.0, 135.0, 100.0, 22.0 ],
+					"patching_rect" : [ 1073.0, 168.0, 331.0, 62.0 ],
+					"text" : ";\rmax launchbrowser https://bitbucket.org/AdrianArtacho/tesser_livescore/src/master/"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.301961, 0.301961, 0.301961, 1.0 ],
+					"bgcolor2" : [ 0.301961, 0.301961, 0.301961, 1.0 ],
+					"bgfillcolor_angle" : 270.0,
+					"bgfillcolor_autogradient" : 0.0,
+					"bgfillcolor_color" : [ 0.470588235294118, 0.470588235294118, 0.470588235294118, 1.0 ],
+					"bgfillcolor_color1" : [ 0.301961, 0.301961, 0.301961, 1.0 ],
+					"bgfillcolor_color2" : [ 0.2, 0.2, 0.2, 1.0 ],
+					"bgfillcolor_proportion" : 0.5,
+					"bgfillcolor_type" : "color",
+					"gradient" : 1,
+					"id" : "obj-103",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 1073.0, 131.0, 68.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 640.0, 292.0, 100.0, 22.0 ]
+					"presentation_rect" : [ 969.0, 149.0, 61.0, 22.0 ],
+					"text" : "readme",
+					"textjustification" : 1
 				}
 
 			}
@@ -2294,7 +2319,7 @@
 					"bgfillcolor_proportion" : 0.5,
 					"bgfillcolor_type" : "gradient",
 					"id" : "obj-82",
-					"items" : [ 0, ",", 0, ",", "<no IP>" ],
+					"items" : [ "<no IP>", ",", "LOCAL", ",", "android_A", ",", "android_B", ",", "BC_tablet" ],
 					"maxclass" : "umenu",
 					"numinlets" : 1,
 					"numoutlets" : 3,
@@ -10665,7 +10690,7 @@
 									"numoutlets" : 3,
 									"outlettype" : [ "", "", "" ],
 									"patching_rect" : [ 330.0, 79.0, 260.0, 22.0 ],
-									"restore" : [ 0 ],
+									"restore" : [ 60.0 ],
 									"saved_object_attributes" : 									{
 										"parameter_enable" : 0,
 										"parameter_mappable" : 0
@@ -10684,7 +10709,7 @@
 									"numoutlets" : 3,
 									"outlettype" : [ "", "", "" ],
 									"patching_rect" : [ 85.0, 79.0, 238.0, 22.0 ],
-									"restore" : [ 0 ],
+									"restore" : [ 0.0 ],
 									"saved_object_attributes" : 									{
 										"parameter_enable" : 0,
 										"parameter_mappable" : 0
@@ -31310,6 +31335,13 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-109", 0 ],
+					"source" : [ "obj-103", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-59", 1 ],
 					"midpoints" : [ 417.833312999999976, 177.5, 319.833312999999976, 177.5 ],
 					"source" : [ "obj-104", 0 ]
@@ -32255,7 +32287,8 @@
 			}
 , 			{
 				"name" : "M4L.api.RemoteMatchIdToIndex.maxpat",
-				"bootpath" : "C74:/patchers/m4l/LiveAPI resources/helpers",
+				"bootpath" : "~/Documents/Max 8/Projects/[TesserAkt]/Tesser_LiveScore/Tesser_LiveScore/patchers",
+				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
 			}
@@ -32295,8 +32328,8 @@
 			}
 , 			{
 				"name" : "LiveScore.calculate-bars.js",
-				"bootpath" : "~/Documents/Max 8/Packages/MaxScore/javascript",
-				"patcherrelativepath" : "../../../../../Packages/MaxScore/javascript",
+				"bootpath" : "~/Documents/Max 8/Projects/[TesserAkt]/Tesser_LiveScore/Tesser_LiveScore/code",
+				"patcherrelativepath" : "../code",
 				"type" : "TEXT",
 				"implicit" : 1
 			}
@@ -32309,8 +32342,8 @@
 			}
 , 			{
 				"name" : "percussionMap.txt",
-				"bootpath" : "~/Documents/Max 8/Packages/MaxScore/patchers/maps",
-				"patcherrelativepath" : "../../../../../Packages/MaxScore/patchers/maps",
+				"bootpath" : "~/Documents/Max 8/Projects/[TesserAkt]/Tesser_LiveScore/Tesser_LiveScore/data",
+				"patcherrelativepath" : "../data",
 				"type" : "TEXT",
 				"implicit" : 1
 			}
@@ -32351,36 +32384,36 @@
 			}
 , 			{
 				"name" : "maxscore.proportionalNotation.js",
-				"bootpath" : "~/Documents/Max 8/Packages/MaxScore/javascript",
-				"patcherrelativepath" : "../../../../../Packages/MaxScore/javascript",
+				"bootpath" : "~/Documents/Max 8/Projects/[TesserAkt]/Tesser_LiveScore/Tesser_LiveScore/code",
+				"patcherrelativepath" : "../code",
 				"type" : "TEXT",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "MaxScoreKeyMap.txt",
-				"bootpath" : "~/Documents/Max 8/Packages/MaxScore/patchers/maps",
-				"patcherrelativepath" : "../../../../../Packages/MaxScore/patchers/maps",
+				"bootpath" : "~/Documents/Max 8/Projects/[TesserAkt]/Tesser_LiveScore/Tesser_LiveScore/data",
+				"patcherrelativepath" : "../data",
 				"type" : "TEXT",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "mouseEvents.js",
-				"bootpath" : "~/Documents/Max 8/Packages/MaxScore/javascript",
-				"patcherrelativepath" : "../../../../../Packages/MaxScore/javascript",
+				"bootpath" : "~/Documents/Max 8/Projects/[TesserAkt]/Tesser_LiveScore/Tesser_LiveScore/code",
+				"patcherrelativepath" : "../code",
 				"type" : "TEXT",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "boxSize.js",
-				"bootpath" : "~/Documents/Max 8/Packages/MaxScore/javascript",
-				"patcherrelativepath" : "../../../../../Packages/MaxScore/javascript",
+				"bootpath" : "~/Documents/Max 8/Projects/[TesserAkt]/Tesser_LiveScore/Tesser_LiveScore/code",
+				"patcherrelativepath" : "../code",
 				"type" : "TEXT",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "jit.pane.js",
-				"bootpath" : "~/Documents/Max 8/Packages/MaxScore/javascript",
-				"patcherrelativepath" : "../../../../../Packages/MaxScore/javascript",
+				"bootpath" : "~/Documents/Max 8/Projects/[TesserAkt]/Tesser_LiveScore/Tesser_LiveScore/code",
+				"patcherrelativepath" : "../code",
 				"type" : "TEXT",
 				"implicit" : 1
 			}
@@ -32422,6 +32455,13 @@
 				"name" : "somecode.js",
 				"bootpath" : "~/Documents/Max 8/Packages/MaxScore/javascript",
 				"patcherrelativepath" : "../../../../../Packages/MaxScore/javascript",
+				"type" : "TEXT",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "IPaddresses.txt",
+				"bootpath" : "~/Documents/Max 8/Projects/[TesserAkt]/Tesser_LiveScore/Tesser_LiveScore/data",
+				"patcherrelativepath" : "../data",
 				"type" : "TEXT",
 				"implicit" : 1
 			}
