@@ -2,22 +2,19 @@ This Patch is part of the [TESSER environment](https://bitbucket.org/AdrianArtac
 
 ![TTESS:Logo](https://bitbucket.org/AdrianArtacho/tesserakt/raw/HEAD/TESSER_logo.png)
 
-# Tesser_LiveScore #
+# Tesser_LiveScore
 
 This README would normally document whatever steps are necessary to get your application up and running.
 
-### What is this repository for? ###
+![TESS:LiveScore](https://docs.google.com/drawings/d/e/2PACX-1vTDb3JHRnbVyNpVd8H1z1jwg7UBdBspjpo8RiEu99Ez8TXCJo3-bjTYUKrLW9U_EpVagHP517YWySyY/pub?w=800&h=141)
+
+### What is this repository for?
 
 * Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
+* Versio
 
-### How do I get set up? ###
+____
 
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+# To-Do
 
+- Document
